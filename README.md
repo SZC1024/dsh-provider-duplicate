@@ -30,10 +30,10 @@ github:SZC1024/dsh-provider-duplicate
 Pin a tag to keep reinstalls reproducible:
 
 ```
-github:SZC1024/dsh-provider-duplicate#v1.0.0
+github:SZC1024/dsh-provider-duplicate#v1.0.1
 ```
 
-From a local checkout, enter the absolute directory path. Requires DSH `>=0.3.0-rc.5 <0.4.0-0` (`engines.dsh`).
+From a local checkout, enter the absolute directory path. Requires DSH `>=0.3.0-rc.1 <0.4.0-0` (`engines.dsh`).
 
 ## Limitations
 

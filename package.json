@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-provider-duplicate",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Duplicate configured model providers on Settings -> Models while reusing base URL, API key, and advanced settings, so you only need to adjust the provider ID, protocol, and models.",
   "type": "module",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://github.com/SZC1024/dsh-provider-duplicate#readme",
   "engines": {
-    "dsh": ">=0.3.0-rc.5 <0.4.0-0"
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
   },
   "exports": {
     ".": "./index.js",
