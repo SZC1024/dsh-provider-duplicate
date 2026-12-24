@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Duplicate model providers",
+    "description": "Adds a Duplicate action and quick metadata summary to each configured provider card on Settings → Models. Creates a new custom provider while reusing the source's base URL, stored API key (copied independently on the Host or shared by reference, never exposed to the browser), and advanced fields such as cacheRetention and retryPolicy, so you only need to pick a new Provider ID, switch the API protocol, and edit or fetch models. Also provides the duplicate_model_provider tool. Disabling or removing this plugin leaves previously created providers and credentials untouched."
+  }
+}

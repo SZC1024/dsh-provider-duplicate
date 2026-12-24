@@ -1,0 +1,44 @@
+{
+  "name": "@local/dsh-provider-duplicate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Duplicate configured model providers on Settings -> Models while reusing base URL, API key, and advanced settings, so you only need to adjust the provider ID, protocol, and models.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SZC1024/dsh-provider-duplicate.git"
+  },
+  "homepage": "https://github.com/SZC1024/dsh-provider-duplicate#readme",
+  "engines": {
+    "dsh": ">=0.3.0-rc.5 <0.4.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "duplicate.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-settings-models"
+      ]
+    }
+  }
+}
